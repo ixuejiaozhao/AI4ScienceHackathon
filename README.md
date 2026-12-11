@@ -1,0 +1,1 @@
+# TRAE-on-Campus_SCU_AI4ScienceHackathon
